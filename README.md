@@ -1,6 +1,6 @@
 # Grounder (grounder.net) client examples
 
-Grounder is a search API and MCP server for AI agents. Each question goes to sources Grounder chose by hand, with chosen backups. The HTTP API and MCP share the same account usage.
+Grounder is a search API and MCP server for AI agents, and it delivers the source straight to your agent: each question goes to sources Grounder chose by hand, with chosen backups. The HTTP API and MCP share the same account usage.
 Pick the one that fits the client:
 
 | Way in | Credential | Fits |
