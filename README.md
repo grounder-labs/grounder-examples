@@ -26,7 +26,7 @@ There are two kinds:
 
 - A full key searches, and also reads the account from a terminal or agent with `GET /v1/account`.
 - A search-only key searches and calls the drop-in
-  endpoints. Everything else answers `403 forbidden`. Use one for a key that is shared, such as one a gateway hands to
+  endpoints, and `GET /v1/account` answers it the server version alone. Everything else of the account answers `403 forbidden`. Use one for a key that is shared, such as one a gateway hands to
   several people. Choose "Search only" when you make it, or see https://grounder.net/docs/api for making one through the API.
 
 ## Search
@@ -85,7 +85,7 @@ Use `https://api.grounder.net/mcp` for the full custom connector, or
 `https://api.grounder.net/mcp/directory` for the directory connector. The directory connector offers search by query and account information. Its search also accepts location, time zone, result limit, age and whether to include text. It uses the account’s saved search choice. To search with Grounder direct through the directory connector, save your browser’s user agent at https://grounder.net/account/routing.
 
 Both take either credential. Sign in when the client opens Grounder's screen, or, in a client that sends headers, send
-a search key as `Authorization: Bearer <key>` instead. Over MCP, a search-only key lists `search`.
+a search key as `Authorization: Bearer <key>` instead. Over MCP, a search-only key lists `search` and `user_info`, which answers it the server version alone.
 
 The connector lists `search` and `user_info`.
 
