@@ -92,7 +92,7 @@ def main():
               hit["provenance"]["found_by"],
               hit["provenance"].get("licensed_basis", ""))
     if result.get("no_topic"):
-        print("No topic fits this question.")
+        print("Nothing answered this question.")
     for topic in result["topics"]:
         print(topic["name"], topic["source"], topic["server"], topic["status"])
     usage = result["usage"]
