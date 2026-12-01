@@ -31,8 +31,6 @@ def request_body(args):
     # What the person typed here is the user's own message, so it is sent as such
     body = {"query": args.query, "top_k": args.top_k,
             "context": {"prompt_content": args.query}}
-    if args.days:
-        body["filters"] = {"recency": {"mode": "rolling", "days": args.days}}
     if args.mode:
         body["mode"] = args.mode
     if args.url or args.site:
@@ -74,8 +72,6 @@ def main():
     parser.add_argument("query", help="what to search for")
     parser.add_argument("--top-k", type=int, default=5,
                         help="how many results (1-100, default 5)")
-    parser.add_argument("--days", type=int,
-                        help="only results published within this many days")
     parser.add_argument("--mode", choices=("grounder-provider", "grounder-direct"))
     parser.add_argument("--url", action="append",
                         help="a page to read by address, up to five")
