@@ -48,7 +48,7 @@ wiring check or benchmark. The same request with curl:
 curl https://api.grounder.net/v1/search \
   -H "Authorization: Bearer $GROUNDER_KEY" \
   -H "Content-Type: application/json" \
-  -d '{"query": "offshore wind capacity", "top_k": 5}'
+  -d '{"query": "offshore wind capacity"}'
 ```
 
 The request and response fields are at https://grounder.net/docs/api/search.
